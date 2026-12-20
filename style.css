@@ -1,0 +1,125 @@
+/* ===== Style du site : simple, en rose pâle (repris de mon style.css du TP4-5) ===== */
+
+/* Typographie et fond de la page (TP4-5) */
+body {
+  font-family: Arial, Helvetica, sans-serif; /* famille générique en fin de liste */
+  font-size: 1rem;                 /* rem : respecte le réglage du navigateur */
+  line-height: 1.5;
+  color: #333333;
+  background-color: #fdf2f5;       /* rose pâle */
+  max-width: 900px;                /* largeur fixée ... */
+  margin: 0 auto;                  /* ... et marges auto : page centrée (TP6) */
+  padding: 0 1rem;
+}
+
+header {
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+h1 {
+  margin: 0.5rem 0;
+  font-weight: normal;
+  color: #c2185b;
+}
+
+h2 {
+  color: #c2185b;
+  border-bottom: 2px solid #f8d7e3;
+  padding-bottom: 0.3rem;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+/* Menu cliquable sans puces (TP4-5) */
+#menu {
+  list-style-type: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  text-align: center;
+}
+
+#menu li {
+  display: inline-block;           /* menu horizontal */
+  margin: 4px;
+}
+
+/* Liens du menu en forme de bouton + pseudo-classes (TP4-5) */
+#menu a {
+  display: inline-block;
+  padding: 10px 20px;
+  color: #333333;
+  font-weight: bold;
+  text-decoration: none;
+  background-color: #f8d7e3;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+#menu a:hover {
+  color: #ffffff;
+  background-color: #e87fa5;
+}
+
+#menu a:active {
+  background-color: #c2185b;
+}
+
+#menu a:focus {
+  outline: 3px solid #c2185b;
+  outline-offset: 2px;
+}
+
+/* Menu des ancres du CV */
+#menu-cv {
+  list-style-type: none;
+  margin: 0 0 1rem;
+  padding: 0;
+  text-align: center;
+}
+
+#menu-cv li {
+  display: inline-block;
+  margin: 4px 8px;
+}
+
+#menu-cv a {
+  color: #c2185b;
+}
+
+/* Sections : boîtes blanches (modèle de boîte, TP6) */
+section {
+  background-color: #ffffff;
+  margin: 1.5rem 0;                /* marge externe */
+  padding: 1rem 1.5rem;            /* marge interne */
+  border-radius: 12px;
+}
+
+/* Vidéos : centrées avec les marges auto (TP6) */
+iframe, video {
+  display: block;
+  margin: 1rem auto;
+  border: none;
+}
+
+/* Carte d'image : centrée */
+#carte img {
+  display: block;
+  margin: 0 auto;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem 0;
+}
+
+footer a {
+  color: #c2185b;
+}
+
+address {
+  font-style: normal;
+}

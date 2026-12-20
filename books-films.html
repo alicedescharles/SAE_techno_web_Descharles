@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My favourite books and films - Alice Descharles</title>
+    <!-- one style sheet for the whole site (TP4-5) -->
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body id="top">
+    <header>
+      <h1>My favourite books and films</h1>
+    </header>
+
+    <!-- Menu: links between the pages of the site (TP2) -->
+    <nav>
+      <ul id="menu">
+        <li><a href="index.html">My CV</a></li>
+        <li><a href="passions.html">My interest</a></li>
+        <li><a href="books-films.html">Books and films</a></li>
+        <li><a href="town.html">My town</a></li>
+        <li><a href="iut.html">The IUT</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- Clickable image with several zones: image map (TP3).
+           Each zone sends to the part of the page about the book or the film -->
+      <section id="carte">
+        <h2>My book and my film</h2>
+        <img src="book-film.jpg" alt="Photo of my favourite book and my favourite film" width="600" height="452" usemap="#livre-film">
+        <map name="livre-film">
+          <area shape="poly" coords="141,139,316,146,312,419,137,401" href="#book" alt="My favourite book: And Then There Were None by Agatha Christie">
+          <area shape="rect" coords="315,94,538,401" href="#film" alt="My favourite film: Anastasia">
+        </map>
+      </section>
+
+      <!-- TEXT (SAE): about 250 words, illustrated by the photo above -->
+      <section id="book">
+        <h2>My favourite book: <em>And Then There Were None</em>, Agatha Christie</h2>
+        <!-- short summary of the book -->
+        <p>Ten people who do not know each other are invited to an island by a mysterious host, once there, a voice accuses each of them of a crime and then, one by one, they die following a nursery rhyme (and each time, one of the ten little figurines disappears)!</p>
+        <p>I love this book because when I was little I really had a lot of trouble reading anything other than the Alice detective books and it is the first book, thanks to my parents, that I was able to really enjoy that was not that, the story is great, it is scary, we do not know who is the next one who is going to die but we know more or less how thanks to the nursery rhyme!!!</p>
+      </section>
+
+      <section id="film">
+        <h2>My favourite film: <em>Anastasia</em></h2>
+        <!-- short summary of the film -->
+        <p>Anya is an orphan who does not remember her past, she meets Dimitri and Vladimir who want to pass her off as the princess Anastasia, the daughter of the last tsar of Russia, to get the reward of her grandmother who lives in Paris, but the evil Rasputin wants to kill her!</p>
+        <p>I loved this film because this story fascinated me, I dreamed that it was true, that the princess was alive. I loved her yellow dress, I was super scared of the villain Rasputin and the song <em>In the Dark of the Night</em> is for me the best villain song of all the cartoons.</p>
+      </section>
+    </main>
+
+    <footer>
+      <!-- link back to the top of the page (TP2) -->
+      <p><a href="#top">Back to top ↑</a></p>
+    </footer>
+  </body>
+</html>
